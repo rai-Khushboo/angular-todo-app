@@ -1,0 +1,34 @@
+body {
+  background-color: #f8f9fc;
+}
+
+/* Card smooth hover */
+.task-card {
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Completed task background */
+.completed-task {
+  background-color: #f1f3f7;
+}
+
+/* Buttons animation */
+.btn {
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Input focus effect */
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
